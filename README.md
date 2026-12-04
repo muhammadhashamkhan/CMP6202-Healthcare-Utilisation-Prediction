@@ -25,6 +25,3 @@ Random sample of 5,000 rows (seed 42); holdout and five-fold model tuning use st
 - `outputs/`: reproducible results
 - `requirements.txt`: tested dependency versions
 - `run.log`, `tests.log`: executed results
-
-## Limitations and attribution
-Historical US data does not establish current performance, causation or clinical need. The dataset is a subset without dates, person IDs, or reliable timing of all predictors. Do not deploy for healthcare access decisions. OpenAI ChatGPT (2026) assisted with the code, validation, plots and accompanying report draft. Students must reproduce results, understand the method, write their own reflection, cite assistance and follow their institution's assessment requirements. Do not claim independent authorship of this worked example.
