@@ -1,0 +1,23 @@
+{
+  "raw_rows": 20190,
+  "raw_duplicates": 11065,
+  "sample_rows": 5000,
+  "sample_duplicates": 1622,
+  "unique_profiles": 971,
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "train_positive": 1089,
+  "test_positive": 273,
+  "train_mean_visits": 2.9445,
+  "train_median_visits": 2.0,
+  "train_max_visits": 72,
+  "fractional_physlm": 1052,
+  "fractional_disea": 18396,
+  "group_overlap": 0
+}
+   model  cv_balanced_accuracy    cv_sd                                                                         params  train_accuracy  train_balanced_accuracy  train_precision  train_recall  train_f1  train_roc_auc  test_accuracy  test_balanced_accuracy  test_precision  test_recall  test_f1  test_roc_auc
+   Dummy              0.500000 0.000000                                                                             {}         0.72775                 0.500000         0.000000      0.000000  0.000000       0.500000          0.727                0.500000        0.000000     0.000000 0.000000      0.500000
+Logistic              0.566058 0.036163 {'logisticregression__C': 0.1, 'logisticregression__class_weight': 'balanced'}         0.60050                 0.596780         0.357901      0.588613  0.445139       0.618481          0.686                0.566733        0.400966     0.304029 0.345833      0.620998
+  Forest              0.585726 0.024396            {'class_weight': 'balanced', 'max_depth': 5, 'min_samples_leaf': 1}         0.62100                 0.617762         0.378486      0.610652  0.467323       0.671441          0.666                0.567846        0.379447     0.351648 0.365019      0.562203
+Forest [[570 157]
+ [177  96]]

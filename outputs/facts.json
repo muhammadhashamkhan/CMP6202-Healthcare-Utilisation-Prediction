@@ -1,0 +1,17 @@
+{
+  "raw_rows": 20190,
+  "raw_duplicates": 11065,
+  "sample_rows": 5000,
+  "sample_duplicates": 1622,
+  "unique_profiles": 971,
+  "train_rows": 4000,
+  "test_rows": 1000,
+  "train_positive": 1089,
+  "test_positive": 273,
+  "train_mean_visits": 2.9445,
+  "train_median_visits": 2.0,
+  "train_max_visits": 72,
+  "fractional_physlm": 1052,
+  "fractional_disea": 18396,
+  "group_overlap": 0
+}

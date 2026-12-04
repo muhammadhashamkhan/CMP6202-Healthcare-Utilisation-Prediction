@@ -1,0 +1,8 @@
+test_partitions (test_analysis.TestExperiment.test_partitions) ... ok
+test_saved_metrics (test_analysis.TestExperiment.test_saved_metrics) ... ok
+test_target_and_inputs (test_analysis.TestExperiment.test_target_and_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.262s
+
+OK
