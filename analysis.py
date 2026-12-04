@@ -1,5 +1,4 @@
 """CMP6202 worked example: historical outpatient utilisation classification.
-AI assistance: OpenAI ChatGPT (2026) helped create the code and documentation.
 Dataset: RAND HIE, public-domain subset distributed by statsmodels.
 """
 from pathlib import Path
